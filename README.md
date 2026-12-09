@@ -3,8 +3,6 @@
 
 [**Wolff's Store**](https://wolffsroom.github.io/WolffsRoomSite/) · [**Releases**](https://github.com/WolffsRoom/ICEY-Vita/releases) · [**Report an issue**](https://github.com/WolffsRoom/ICEY-Vita/issues) · [**Original game on Steam**](https://store.steampowered.com/app/553640/ICEY/)
 
-# ICEY Vita
-*Don't listen to the narrator. Now, on PlayStation Vita.* <br>
 *An unofficial native Unity port by **Wolff's Room**.*
 
 <a href="https://github.com/WolffsRoom/ICEY-Vita/releases"><img src="https://img.shields.io/github/downloads/WolffsRoom/ICEY-Vita/total?style=for-the-badge&color=blue&logo=github" alt="Downloads"></a>
@@ -21,11 +19,6 @@
 </div>
 
 ---
-<h2 align="center">ICEY for PS Vita (Unofficial Fan Port)</h2>
-
-<p align="center">
-  <a href="assets/logo.png"><img src="assets/logo.png" width="420" alt="ICEY logo"></a>
-</p>
 
 ## Contents
 
@@ -43,14 +36,14 @@ The goal is a **1:1 port**: the same stages, combat, narrator, music and visual 
 
 | Edition | Version | Title ID | Status |
 |---|---|---|---|
-| **Full Game** | **full08** (internal) | `ICEY00001` | All 164 scenes compile with 0 errors. Validated on Vita3K. Real-hardware testing in progress. |
+| **Full Game** | **ICEY-0.20**| `ICEY00001` | All 164 scenes compile with 0 errors. <br> Validated on Vita3K. Real-hardware testing in progress. |
 
 > [!IMPORTANT]
-> Public builds are published only on [GitHub Releases](https://github.com/WolffsRoom/ICEY-Vita/releases). This repository does not contain game data. You need your own legal copy of ICEY.
+> Public builds are published only on [GitHub Releases](https://github.com/WolffsRoom/ICEY-Vita/releases). <br>
+> This repository does not contain game data. You need your own legal copy of ICEY.
 
 ### Known issues
 
-- Real PS Vita validation of the `full08` build (memory and performance fixes) is still in progress.
 - Some heavy screen filters are disabled or simplified on Vita to avoid GPU corruption (see [Port-specific changes](#port-specific-changes)).
 - Screen distortion effects (heat haze, black hole) use a lightweight shimmer instead of a full framebuffer refraction.
 - The Vita has no L2/R2 triggers. Actions bound only to those triggers on other platforms are being remapped.
@@ -70,7 +63,7 @@ The goal is a **1:1 port**: the same stages, combat, narrator, music and visual 
 </tr>
 </table>
 
-<sub>Development captures at 960 × 544 from the `full08` build on Vita3K. Details may differ on real hardware and in later builds.</sub>
+<sub>Details may differ on real hardware and in later builds.</sub>
 
 ## Controls
 
