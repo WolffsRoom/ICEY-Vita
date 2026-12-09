@@ -5,12 +5,9 @@
 
 *An unofficial native Unity port by **Wolff's Room**.*
 
+<a href="https://github.com/WolffsRoom/ICEY-Vita/releases/latest"><img src="https://img.shields.io/github/v/release/WolffsRoom/ICEY-Vita?style=for-the-badge&color=brightgreen&logo=github" alt="Latest public release">
 <a href="https://github.com/WolffsRoom/ICEY-Vita/releases"><img src="https://img.shields.io/github/downloads/WolffsRoom/ICEY-Vita/total?style=for-the-badge&color=blue&logo=github" alt="Downloads"></a>
-<a href="https://github.com/WolffsRoom/ICEY-Vita/releases/latest"><img src="https://img.shields.io/github/v/release/WolffsRoom/ICEY-Vita?style=for-the-badge&color=brightgreen&logo=github" alt="Latest public release"></a>
-<br>
-<img src="https://img.shields.io/badge/BUILD-FULL08-ffc107?style=for-the-badge" alt="Internal build full08">
-<img src="https://img.shields.io/badge/STATE-IN%20TESTING-ffc107?style=for-the-badge" alt="In testing">
-<img src="https://img.shields.io/badge/TARGET-60%20FPS-brightgreen?style=for-the-badge" alt="Target 60 FPS">
+</a>
 <br>
 <img src="https://img.shields.io/badge/SOURCE-ANDROID%201.1.1-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Source: Android 1.1.1">
 <img src="https://img.shields.io/badge/PLATFORM-PS%20VITA-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Platform: PS Vita">
